@@ -11,7 +11,7 @@ jobs:
 
     steps:
       # 1️⃣ Checkout repo
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v5
 
       # 2️⃣ Setup Ruby
       - name: Setup Ruby
