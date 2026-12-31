@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-ruby "3.2.2"
+ruby "~>3.2.0"
 
 # Jekyll core
 gem "jekyll", "~> 3.10"
