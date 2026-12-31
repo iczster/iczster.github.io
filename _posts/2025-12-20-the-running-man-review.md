@@ -5,7 +5,7 @@ subtitle: "A slick update that doesn’t quite outrun the original"
 description: "A review of Edgar Wright’s 2025 remake of The Running Man stylish, visually sharp and entertaining, but mixed opinions on execution."
 date: 2025-12-21
 category: film
-image: https://www.cgomovies.co.uk/wp-content/uploads/2025/11/the-running-man-1987-vs-2025-deep-analysis.webp
+image: https://m.media-amazon.com/images/M/MV5BYmU0OWU1MjYtNzc4OC00ODgzLWE4OWMtM2E5ODQ1OGZlMDE2XkEyXkFqcGdeQWFkcmllY2xh._V1_.jpg
 tags: [film, review, action, sci-fi]
 
 director: "Edgar Wright"
